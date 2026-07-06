@@ -5,6 +5,7 @@ while True:
     print("3. Search Student")
     print("4. Delete Student")
     print("5. Exit")
+    print("6. Total Student")
 
     choice = input("Enter choice: ")
 
@@ -31,5 +32,9 @@ while True:
                  print("student Deleted!")
     elif choice =="5":
          break
-                
+    
+    elif choice == "6":
+         print("Total Students", len(student))
+         
+         
 
